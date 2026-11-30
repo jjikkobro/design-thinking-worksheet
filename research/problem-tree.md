@@ -71,12 +71,12 @@ flowchart LR
   classDef branch fill:#FAECE7,stroke:#993C1D,color:#712B13
   classDef policy fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
 
-  A["이중 책임<br/>의심도 놓침도 위험"]
+  A["이중 책임<br/>의심도<br/>놓침도 위험"]
   B["현장 적발 주저<br/>(근거 약함)"]
   C["부정 누락,<br/>뒤늦은 공개"]
   P["처벌, 규정 강화<br/>응시 제한 10년"]
-  E["매 교시<br/>안경 전수 점검"]
-  F["일반 안경, 보청기<br/>착용자 오인과 민원"]
+  E["매 교시<br/>안경<br/>전수 점검"]
+  F["일반 안경,<br/>보청기 착용자<br/>오인과 민원"]
 
   A --> B --> C --> P
   P -. 놓치면 책임 가중 .-> A
@@ -116,7 +116,7 @@ flowchart TB
     KD["D. 처벌 강화<br/>+ 재확인 절차"]
   end
 
-  X["전제 조건<br/>일반 안경 같은 외형<br/>전파 없는 온디바이스 AI<br/>전파법 제29조"]
+  X["전제 조건<br/>일반 안경과<br/>같은 외형<br/>전파 없는<br/>온디바이스 AI<br/>전파법 제29조"]
 
   KA <--> KB
   X -.-> K
