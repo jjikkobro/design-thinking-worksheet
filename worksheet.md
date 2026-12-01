@@ -15,24 +15,24 @@
 
 Day 1 · 11월 30일 (월)
 
-- [ ] `worksheet.md`
+- [x] `worksheet.md`
 - [x] `research/status-report.md`
 - [ ] `research/stakeholders.md`
-- [ ] `research/market-tam-sam.md`
-- [ ] `research/causes-hypotheses.md`
+- [x] `research/market-tam-sam.md`
+- [x] `research/causes-hypotheses.md`
 
 Day 2 · 12월 1일 (화)
 
-- [ ] `research/segment-map.md`
-- [ ] `research/solution-som.md`
+- [x] `research/segment-map.md`
+- [x] `research/solution-som.md`
 - [ ] `prototype/concept-prototype.html`
 - [ ] `DESIGN.md` (작업 폴더에 복사해 쓴 경우)
-- [ ] `interviews/persona-cards.md`
-- [ ] `interviews/interview-plan.md`
+- [x] `interviews/persona-cards.md`
+- [x] `interviews/interview-plan.md`
 - [ ] `interviews/pair-interview-notes.md`
 - [ ] `interviews/virtual-interviews.md`
 - [ ] `interviews/interview-report.md`
-- [ ] `worksheet.md` (Day 2 내용까지 채운 것)
+- [x] `worksheet.md` (Day 2 내용까지 채운 것)
 
 ## 차례
 
