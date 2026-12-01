@@ -611,12 +611,12 @@
   }
   var tabs = document.querySelectorAll(".demo-tab");
   var panes = document.querySelectorAll(".demo-pane");
-  function go(step) {
+  function go(step, instant) {
     tabs.forEach(function (t, i) { t.classList.toggle("on", i === step); });
     panes.forEach(function (p, i) { p.classList.toggle("on", i === step); });
     demoTouch(step);
     if (step === 1 && !boardShown) { boardShown = true; setPhase(0); }
-    document.querySelector(".demo-frame").scrollIntoView({ block: "start" });
+    document.querySelector(".demo-frame").scrollIntoView({ block: "start", behavior: instant ? "instant" : "smooth" });
   }
   tabs.forEach(function (t) { t.addEventListener("click", function () { go(+t.dataset.step); }); });
   document.querySelectorAll("[data-go]").forEach(function (b) { b.addEventListener("click", function () { go(+b.dataset.go); }); });
@@ -721,6 +721,14 @@
     var d = done[n][cur];
     var msg = (notes[n] && notes[n][cur]) || (d === s.rooms ? "모든 교실 확인 완료" : "확인 진행 중");
     document.getElementById("siteDetail").innerHTML = "<b>" + n + " 고사장, " + phases[cur] + "</b><br>교실 " + d + " / " + s.rooms + " 확인. " + msg;
+  }
+
+  // ?step=1~3 이면 데모 해당 단계를 열고 데모로 이동 (바로가기 링크, README 캡처용)
+  var initStep = parseInt(params.get("step"), 10);
+  if (initStep >= 1 && initStep <= 3) {
+    if (initStep === 2) selSite = "F";
+    go(initStep - 1, true);
+    if (initStep === 2) setPhase(1);
   }
 
   // ---------- 문의 폼 ----------
